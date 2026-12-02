@@ -7,7 +7,7 @@
   "hasAdminPanel": false,
   "homepage": "https://github.com/Unionedgebank/FriendPackageBuilder",
   "changelogUrl": "https://raw.githubusercontent.com/Unionedgebank/FriendPackageBuilder/main/CHANGELOG.md",
-  "configUrl": "https://raw.githubusercontent.com/Unionedgebank/FriendPackageBuilder/main/friendpackagebuilder/config.json",
+  "configUrl": "https://raw.githubusercontent.com/Unionedgebank/FriendPackageBuilder/main/config.json",
   "downloadUrl": "https://github.com/Unionedgebank/FriendPackageBuilder/archive/refs/heads/main.zip",
   "repository": {
     "type": "git",
