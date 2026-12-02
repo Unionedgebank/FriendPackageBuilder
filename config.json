@@ -1,9 +1,10 @@
+
 {
   "name": "Donation Remote Support Package Builder",
   "shortName": "friendpackagebuilder",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "Donation Remote Support",
-  "description": "MeshCentral UI plugin that provides download links for authorised support packages.",
+  "description": "MeshCentral plugin providing PDF and MSI downloads for authorised remote support packages.",
   "hasAdminPanel": false,
   "homepage": "https://github.com/Unionedgebank/FriendPackageBuilder",
   "changelogUrl": "https://raw.githubusercontent.com/Unionedgebank/FriendPackageBuilder/main/CHANGELOG.md",
